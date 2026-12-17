@@ -1,0 +1,451 @@
+/* =====================================================
+   1. RESET & BODY (berlaku di semua halaman)
+   ===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(
+    to bottom,
+    #dfbaec 0%,
+    #dfbaec 50%,
+    #f0b6c4 100%
+  );
+  background-repeat: no-repeat;
+  background-attachment: fixed;   /* gradasi menutup layar penuh */
+  color: #1a1a4e;
+  min-height: 100vh;
+}
+
+/* =====================================================
+   2. NAVBAR (sama di semua halaman)
+   ===================================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(
+    to bottom,
+    #eeb3e7 0%,
+    #e5d5f5 50%,
+    #e8c8f3 100%
+  );
+}
+
+.logo {
+  color: #df93d0;
+  font-size: 26px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #172554;
+  font-weight: bold;
+}
+
+.nav-menu a:hover {
+  color: #60a5fa;
+}
+
+/* =====================================================
+   3. TOMBOL
+   ===================================================== */
+.btn {
+  display: inline-block;
+  background-color: #ff65ba;
+  color: rgb(255, 187, 235);
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #ff70d7;
+}
+
+/* =====================================================
+   4. HOME: HERO
+   ===================================================== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 8%;
+  min-height: 450px;
+  background: linear-gradient(
+    to bottom,
+    #dfbaec 0%,
+    #d9bdf5 50%,
+    #fe97b6 100%
+  );
+}
+
+.hero-content {
+  max-width: 550px;
+}
+
+.hero-content h1 {
+  font-size: 25px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.hero-image {
+  flex: 0 0 300px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+
+/* =====================================================
+   5. HOME: PRODUK DIAMOND
+   ===================================================== */
+.products {
+  padding: 80px 8%;
+  background: linear-gradient(
+    to bottom,
+    #fe97b6 0%,
+    #d9bdf5 50%,
+    #dfbaec 100%
+  );
+}
+
+.product-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.product-title h2 {
+  font-size: 30px;
+  color: #891c54;
+  margin-bottom: 10px;
+}
+
+.product-title p {
+  color: #3e1d34;
+  font-size: 15px;
+}
+
+.product-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.product-card {
+  background-color: rgb(255, 220, 240);
+  width: 220px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.product-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  border-radius: 45px;
+}
+
+.product-card h3 {
+  color: #711a60;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #3b82f6;
+  font-weight: bold;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background-color: #d96cc7;
+  color: white;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.product-card button:hover {
+  background-color: #ff9fe5;
+}
+
+/* =====================================================
+   6. FOOTER (Home)
+   ===================================================== */
+.footer {
+  color: #7a2121;
+  background: linear-gradient(
+    to bottom,
+    #dfbaec 0%,
+    #edb6d7 50%,
+    #f0b6c4 100%
+  );
+  padding: 10px 8%;
+  text-align: center;
+}
+
+/* =====================================================
+   7. PROFILE (About Me)
+   ===================================================== */
+.about-hero {
+  height: 80vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), /* lapisan gelap */
+    url("../image/kaguralejen.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hero-text p {
+  margin-top: 15px;
+  font-size: 20px;
+  color: white;
+}
+
+.about-detail {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.about-photo {
+  width: 300px;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  color: #9b1c5c;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* =====================================================
+   8. CONTACT
+   ===================================================== */
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.contact-title {
+  font-size: 28px;
+  font-weight: normal;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.social-list {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 100px;
+}
+
+.social-card {
+  width: 155px;
+  padding: 20px 10px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  color: #1a1a1a;
+  transition: transform 0.2s;
+}
+
+.social-card:hover {
+  transform: translateY(-6px);
+}
+
+.social-card img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.social-card h3 {
+  font-size: 18px;
+  font-weight: normal;
+}
+
+.social-card p {
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 6px;
+}
+
+.warranty-text {
+  max-width: 350px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.warranty-link {
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+.warranty-link:hover {
+  text-decoration: underline;
+}
+
+/* =====================================================
+   9. FORM KLAIM GARANSI
+   ===================================================== */
+.form-header {
+  padding: 30px 50px;
+}
+
+.form-header h1 {
+  font-size: 32px;
+  font-weight: normal;
+  color: #000;
+}
+
+.form-header p {
+  font-size: 28px;
+  color: #9b6a8f;
+}
+
+.form-page {
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px 80px;
+}
+
+.claim-form {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+}
+
+.claim-form label {
+  font-size: 16px;
+  color: #5a4a5a;
+  margin-bottom: 4px;
+}
+
+.claim-form input,
+.claim-form select {
+  height: 50px;
+  padding: 0 15px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid #cfa9c9;
+  border-radius: 14px;
+  color: #1a1a4e;
+}
+
+.claim-form input:focus,
+.claim-form select:focus {
+  outline: none;
+  border-color: #ff5fb5;   /* garis jadi pink saat diklik */
+}
+
+.claim-button {
+  align-self: center;
+  width: 190px;
+  height: 50px;
+  margin-top: 40px;
+  font-size: 16px;
+  color: #5a4a5a;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid #cfa9c9;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.claim-button:hover {
+  background: #ff5fb5;
+  color: white;
+}
+
+/* =====================================================
+   10. RESPONSIVE HP (satu blok untuk semua halaman)
+   ===================================================== */
+@media (max-width: 768px) {
+  /* navbar */
+  .navbar { padding: 15px 20px; }
+  .nav-menu { gap: 12px; }
+  .nav-menu a { font-size: 14px; }
+
+  /* home */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    padding: 50px 8%;
+  }
+  .hero-image { flex: none; }
+
+  /* profile */
+  .about-hero { height: 50vh; }
+  .hero-text h1 { font-size: 38px; }
+  .about-detail { flex-direction: column; text-align: center; }
+  .about-photo { max-width: 100%; }
+
+  /* contact */
+  .social-list { flex-direction: column; gap: 25px; }
+  .contact-title { font-size: 22px; margin-bottom: 40px; }
+  .warranty-text { font-size: 20px; }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Klaim Garansi - MeyStore</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="">
+
+
+  <header class="form-header">
+    <h1>Form klaim garansi</h1>
+    <p>meyStore</p>
+  </header>
+
+
+  <main class="form-page">
+    <form class="claim-form" action="#" method="post">
+      <label for="invoice">No Pesanan</label>
+      <input type="text" id="invoice" name="invoice" required>
+
+      <label for="id-mlbb">ID MLBB</label>
+      <input type="text" id="id-mlbb" name="id_mlbb" required>
+
+      <label for="id-server">ID Server</label>
+      <input type="text" id="id-server" name="id_server" required>
+
+      <label for="alasan">Alasan klaim</label>
+      <select id="alasan" name="alasan" required>
+        <option value="" disabled selected></option>
+        <option value="terlambat">Diamond telat masuk</option>
+        <option value="kurang">Jumlah diamond kurang</option>
+        <option value="tidak-masuk">Diamond tidak masuk</option>
+        <option value="lainnya">Lainnya</option>
+      </select>
+
+      <button type="submit" class="claim-button">Kirim</button>
+
+    </form>
+  </main>
+
+</body>
+</html>
